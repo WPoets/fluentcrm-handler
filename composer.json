@@ -3,7 +3,7 @@
     "license": "GPL-3.0-or-later",
     "type": "awesome-handler",
     "description": "Handler for working with FluentCRM in Awesome Enterprise",
-	"keywords": ["WordPress", "Low Code"," Awesome Enterprise","Shortcode","FLuentCRM"],
+	"keywords": ["WordPress", "Low Code"," Awesome Enterprise", "Shortcode", "FluentCRM"],
 	"homepage": "https://awxdocs.com/",
 	"authors": [
 		{
