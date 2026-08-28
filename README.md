@@ -6,16 +6,19 @@
 
 Integrates FluentCRM with Awesome Enterprise. Introduces fluentcrm.contact.* shortcodes.
 
-It can be installed using following composer command
+It can be installed using the following Composer command
 
 `composer require wpoets/fluentcrm-handler`
 
 ### Changelog  
 
+##### 1.1.1  
+* Improved: JSON data is parsed for the shortcodes before being passed to FluentCRM.
+  
 ##### 1.0.0  
-* Initial release with ability to add/update contacts.
+* Initial release with the ability to add/update contacts.
 
-Here the shortcode that you use once this handler is enabled.
+Here is the shortcode that you use once this handler is enabled.
 `[fluentcrm.contact.add]
 {
 		"first_name" : "Jhon",
